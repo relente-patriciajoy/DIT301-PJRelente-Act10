@@ -1,0 +1,33 @@
+{
+    "name": "cross-platform-todo-app",
+    "version": "1.0.0",
+    "description": "A cross-platform To-Do List application built with React Native for Activity 10",
+    "main": "TodoApp.jsx",
+    "scripts": {
+        "start": "react-native start",
+        "android": "react-native run-android",
+        "ios": "react-native run-ios",
+        "web": "react-scripts start",
+        "test": "jest"
+    },
+    "keywords": [
+        "react-native",
+        "cross-platform",
+        "mobile",
+        "todo",
+        "task-manager"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-native": "^0.72.0",
+        "lucide-react": "^0.263.1"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.20.0",
+        "@babel/preset-env": "^7.20.0",
+        "@babel/runtime": "^7.20.0",
+        "metro-react-native-babel-preset": "^0.76.0"
+    }
+}
